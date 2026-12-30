@@ -125,6 +125,10 @@ dotnet build IronNestFCS.sln -c Release
 
 本项目为非官方的第三方 Mod，与游戏开发商无关。仅供学习与单机娱乐使用，使用风险自负。
 
+## 致谢
+
+Based on original work by [svr2kos2](https://github.com/svr2kos2/IronNestFCS) (IronNestFCS 1.0)。
+
 ---
 
 *光荣归于卡斯蒂利亚!!! 本声明已经过审批。*
